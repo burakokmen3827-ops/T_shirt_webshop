@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ÖKO ▢ Checkout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="nav-logo">ÖKO</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="design.html">Design</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CHECKOUT LAYOUT -->
+  <main class="container" style="padding:40px 20px;">
+    <h1 style="margin-bottom:20px;">Checkout</h1>
+
+    <div style="display:flex; gap:40px; flex-wrap:wrap;">
+      <!-- ORDER SUMMARY -->
+      <section style="flex:1; min-width:260px; background:white; padding:20px; border-radius:12px; border:1px solid #ddd;">
+        <h2>Order Summary</h2>
+        <img id="summaryImg" style="width:180px; border-radius:10px; margin-top:10px;" />
+
+        <p id="summaryName" style="margin-top:10px; font-weight:600;"></p>
+        <p id="summaryColor"></p>
+        <p id="summaryText"></p>
+        <p id="summaryPrice" style="font-size:18px;"></p>
+      </section>
+
+      <!-- CUSTOMER INFO + PAY BUTTON -->
+      <section style="flex:1; min-width:260px; background:white; padding:20px; border-radius:12px; border:1px solid #ddd;">
+        <h2>Your Details</h2>
+
+        <label>Name</label><br />
+        <input id="custName" type="text" style="width:100%; padding:8px; margin:6px 0 12px;" />
+
+        <label>Email</label><br />
+        <input id="custEmail" type="email" style="width:100%; padding:8px; margin:6px 0 12px;" />
+
+        <label>Address</label><br />
+        <textarea id="custAddress" rows="3" style="width:100%; padding:8px; margin:6px 0 16px;"></textarea>
+
+        <button id="payBtn" class="btn-primary">
+          Pay with Stripe
+        </button>
+
+        <p id="checkoutMsg" style="margin-top:12px; color:#6e6e73;"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    © 2025 Öko — A signature on every shirt.
+  </footer>
+
+  <!-- ÖNEMLİ: JS DOSYASINI BURADAN BAĞLIYORUZ -->
+  <script src="checkout.js"></script>
+</body>
+</html>
